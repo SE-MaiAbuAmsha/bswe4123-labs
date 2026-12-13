@@ -1,0 +1,32 @@
+{"time": "2026-12-13T11:17:23.540", "level": "INFO", "service": "client", "request_id": "705ff65a690c", "message": "request", "status": 200, "attempts": 1}
+{"time": "2026-12-13T11:17:43.354", "level": "WARNING", "service": "client", "request_id": "8cdea3d27ae6", "message": "attempt failed", "attempt": 1, "reason": "timeout"}
+{"time": "2026-12-13T11:17:47.895", "level": "WARNING", "service": "client", "request_id": "8cdea3d27ae6", "message": "attempt failed", "attempt": 2, "reason": "timeout"}
+{"time": "2026-12-13T11:17:52.927", "level": "WARNING", "service": "client", "request_id": "8cdea3d27ae6", "message": "attempt failed", "attempt": 3, "reason": "timeout"}
+{"time": "2026-12-13T11:17:52.929", "level": "ERROR", "service": "client", "request_id": "8cdea3d27ae6", "message": "operation failed"}
+{"time": "2026-12-13T11:21:57.346", "level": "WARNING", "service": "client", "request_id": "02a4c230c7e0", "message": "attempt failed", "attempt": 1, "reason": "timeout"}
+{"time": "2026-12-13T11:22:01.876", "level": "WARNING", "service": "client", "request_id": "02a4c230c7e0", "message": "attempt failed", "attempt": 2, "reason": "timeout"}
+{"time": "2026-12-13T11:22:06.899", "level": "WARNING", "service": "client", "request_id": "02a4c230c7e0", "message": "attempt failed", "attempt": 3, "reason": "timeout"}
+{"time": "2026-12-13T11:22:06.901", "level": "ERROR", "service": "client", "request_id": "02a4c230c7e0", "message": "operation failed"}
+{"time": "2026-12-13T11:24:28.296", "level": "WARNING", "service": "client", "request_id": "aa133ab159a2", "message": "attempt failed", "attempt": 1, "reason": "timeout"}
+{"time": "2026-12-13T11:24:32.838", "level": "WARNING", "service": "client", "request_id": "aa133ab159a2", "message": "attempt failed", "attempt": 2, "reason": "timeout"}
+{"time": "2026-12-13T11:24:37.864", "level": "WARNING", "service": "client", "request_id": "aa133ab159a2", "message": "attempt failed", "attempt": 3, "reason": "timeout"}
+{"time": "2026-12-13T11:24:37.866", "level": "ERROR", "service": "client", "request_id": "aa133ab159a2", "message": "operation failed"}
+{"time": "2026-12-13T11:27:08.178", "level": "WARNING", "service": "client", "request_id": "31533ac60e1d", "message": "attempt failed", "attempt": 1, "reason": "timeout"}
+{"time": "2026-12-13T11:27:12.727", "level": "WARNING", "service": "client", "request_id": "31533ac60e1d", "message": "attempt failed", "attempt": 2, "reason": "timeout"}
+{"time": "2026-12-13T11:27:17.762", "level": "WARNING", "service": "client", "request_id": "31533ac60e1d", "message": "attempt failed", "attempt": 3, "reason": "timeout"}
+{"time": "2026-12-13T11:27:17.762", "level": "ERROR", "service": "client", "request_id": "31533ac60e1d", "message": "operation failed"}
+{"time": "2026-12-13T11:35:58.122", "level": "WARNING", "service": "client", "request_id": "37bfd59e0824", "message": "attempt failed", "attempt": 1, "reason": "timeout"}
+{"time": "2026-12-13T11:36:02.652", "level": "WARNING", "service": "client", "request_id": "37bfd59e0824", "message": "attempt failed", "attempt": 2, "reason": "timeout"}
+{"time": "2026-12-13T11:36:07.666", "level": "WARNING", "service": "client", "request_id": "37bfd59e0824", "message": "attempt failed", "attempt": 3, "reason": "timeout"}
+{"time": "2026-12-13T11:36:07.668", "level": "ERROR", "service": "client", "request_id": "37bfd59e0824", "message": "operation failed"}
+{"time": "2026-12-13T11:41:54.448", "level": "WARNING", "service": "client", "request_id": "85909b622af0", "message": "attempt failed", "attempt": 1, "reason": "timeout"}
+{"time": "2026-12-13T11:42:07.023", "level": "WARNING", "service": "client", "request_id": "85909b622af0", "message": "attempt failed", "attempt": 2, "reason": "timeout"}
+{"time": "2026-12-13T11:42:20.083", "level": "WARNING", "service": "client", "request_id": "85909b622af0", "message": "attempt failed", "attempt": 3, "reason": "timeout"}
+{"time": "2026-12-13T11:42:20.083", "level": "ERROR", "service": "client", "request_id": "85909b622af0", "message": "operation failed"}
+{"time": "2026-12-13T11:48:15.317", "level": "INFO", "service": "client", "request_id": "5fef3682a622", "message": "request", "status": 201, "attempts": 1}
+{"time": "2026-12-13T11:49:06.194", "level": "INFO", "service": "client", "request_id": "fcde8beb3822", "message": "request", "status": 201, "attempts": 1}
+{"time": "2026-12-13T11:49:12.342", "level": "INFO", "service": "client", "request_id": "9be0622fb35f", "message": "request", "status": 201, "attempts": 1}
+{"time": "2026-12-13T11:49:18.464", "level": "INFO", "service": "client", "request_id": "1e5c07cd23b8", "message": "request", "status": 201, "attempts": 1}
+{"time": "2026-12-13T11:49:24.188", "level": "INFO", "service": "client", "request_id": "4e5fc55ce904", "message": "request", "status": 201, "attempts": 1}
+{"time": "2026-12-13T11:49:26.263", "level": "INFO", "service": "client", "request_id": "aa45e5e15c60", "message": "request", "status": 201, "attempts": 1}
+{"time": "2026-12-13T11:49:28.319", "level": "INFO", "service": "client", "request_id": "d221c0c2b505", "message": "request", "status": 201, "attempts": 1}
